@@ -55,3 +55,11 @@ d)  Profit  and  Loss  Account
  
   The profit and loss statement shows the profit or the loss of a business during a certain time period. The profit and loss statement allows you to view the net profit or the net loss of your business 
   during a particular accounting period, after the deduction of all income expenditure.
+
+
+
+Screenshot  for  balance sheet  is
+======================
+
+![wtally](https://user-images.githubusercontent.com/42760576/44702486-4e09d280-aab1-11e8-8753-781ff3c6ead9.png)
+
